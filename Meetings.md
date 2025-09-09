@@ -3,7 +3,7 @@
 * **Date**: 9th Sep, 2025
 * **Location**: Remote
 * **Members**: SouRov, Tazim, Senam, Aslam , Shuhan
-* **Duration: 30 min. 
+* Duration: 30 min. 
 
 Meeting Topic: Normal Discussion
 
@@ -13,4 +13,4 @@ Meeting Topic: Normal Discussion
 * **Location**: Remote
 * **Members**: SouRov, Tazim, Senam, Aslam , Shuhan
 * **Topic**: Demo Project.
-* ** Duration: 1hour.
+* Duration: 1hour.
