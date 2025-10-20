@@ -1,8 +1,6 @@
-Sprint - 1
--------
-First Meeting: Daily Screm Summery Meeting
-***
+# Sprint-1
 
+### Daily Scrum Meeting
 * **Date**      : 08/09/2025
 * **Duration**  : 50 minutes
 * **Location**  : Mirpur, Dhaka
@@ -17,9 +15,7 @@ Task Assign:
 
 
 
-
-Second Meeting: Daily Scrum Summery Meeting
-***
+## Daily Scrum Meeting
 * **Date**      : 05/10/2025
 * **Duration**  : 40 minutes
 * **Location**  : Mirpur, Dhaka
@@ -28,4 +24,7 @@ Second Meeting: Daily Scrum Summery Meeting
 Done:
 - Landing Page, Contact Page, Card Design
 
+
+# Sprint-2 ( 20th Oct - 20th Nov )
+### Scrum Planning Meeting ( 20th Oct )
 
